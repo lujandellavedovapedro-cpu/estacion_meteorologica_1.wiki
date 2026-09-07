@@ -1,4 +1,7 @@
 
+<img width="1448" height="1086" alt="ChatGPT Image 7 sept 2026, 12_22_32 p m" src="https://github.com/user-attachments/assets/97f2d599-3b35-4c79-8645-a355f3c50ad1" />
+
+
 # 🏗️ Enmaquetado del proyecto
 
 La maqueta fue diseñada para representar visualmente distintos sectores que pueden encontrarse en un ambiente.
